@@ -1,0 +1,15 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Assurance-vie : la baisse de l'abattement au décès à 100 000 € écartée du texte retenu à l'Assemblée
+date: 2026-12-15
+reference: Projet de loi de finances 2027, article 6 bis (supprimé dans le texte de nouvelle lecture à l'Assemblée nationale)
+statut: rejete
+cibles: Assurance-vie, Transmission
+apercu: Le texte du budget retenu par le gouvernement à l'Assemblée supprime la baisse de l'abattement de 152 500 € à 100 000 € votée par le Sénat. Ce n'est pas encore définitif.
+propose: Le Sénat avait voté, le 25 novembre 2026, un article 6 bis qui ramenait de 152 500 € à 100 000 € l'abattement par bénéficiaire sur les sommes d'assurance-vie transmises au décès (article 990 I du code général des impôts), pour les primes versées à partir du 1er janvier 2027. Dans la première partie du budget, sur laquelle le gouvernement a engagé sa responsabilité (article 49.3) le 11 décembre 2026 en nouvelle lecture à l'Assemblée nationale, cet article 6 bis est supprimé. Si ce texte reste en l'état, l'abattement resterait de 152 500 € par bénéficiaire.
+concerne: Les personnes qui versent sur une assurance-vie avant 70 ans, et les bénéficiaires de ces contrats. Si le texte reste en l'état, rien ne changerait pour eux : l'abattement de 152 500 € par bénéficiaire serait maintenu, y compris pour les versements faits à partir de 2027. Les versements faits après 70 ans ne sont pas visés par cet article.
+etape: Le gouvernement a engagé sa responsabilité (article 49.3) le 11 décembre 2026 sur la première partie du budget, en nouvelle lecture à l'Assemblée nationale : ce texte est considéré comme adopté par l'Assemblée si aucune motion de censure n'est votée. Le gouvernement doit aussi faire adopter la seconde partie ; le Sénat examinera ensuite le texte en nouvelle lecture, puis l'Assemblée statuera en lecture définitive, visée vers le 18 ou 19 décembre 2026. Le Conseil constitutionnel pourra ensuite être saisi. Ce n'est définitif qu'après le vote final et la publication de la loi.
+source_nom: Assemblée nationale, texte sur lequel le Gouvernement a engagé sa responsabilité, PLF 2027 nouvelle lecture (12 décembre 2026)
+source_url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609-n0_rapport-fond.pdf
+verifier: Le dossier législatif du budget 2027 à l'Assemblée nationale
+verifier_url: https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027
