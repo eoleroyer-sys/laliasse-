@@ -1,0 +1,15 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Épargne oubliée : le texte retenu à l'Assemblée porte le prélèvement à 40 %
+date: 2026-12-16
+reference: Projet de loi de finances 2027, article 23 (amendement n° 1862 du Gouvernement, nouvelle lecture)
+statut: adopte
+cibles: Assurance-vie, Livrets
+apercu: Le texte du budget retenu à l'Assemblée fixe à 40 % le prélèvement sur l'argent oublié déjà transféré à la Caisse des dépôts (35 % au Sénat, 17 % au départ). Vos comptes actifs ne sont pas concernés. Ce n'est pas encore définitif.
+propose: Le gouvernement a engagé sa responsabilité (article 49.3) le 11 décembre 2026 sur la première partie du budget 2027, en nouvelle lecture à l'Assemblée nationale, en y intégrant son amendement n° 1862 à l'article 23. Le taux du prélèvement exceptionnel sur l'argent oublié déposé à la Caisse des dépôts (comptes bancaires inactifs, contrats d'assurance-vie et de capitalisation non réclamés) passerait de 35 %, voté par le Sénat, à 40 %. Le gouvernement proposait 17 % dans son projet initial. Les autres règles de l'article ne changent pas : le prélèvement porterait sur les sommes détenues au 31 décembre 2026 et serait dû au 1er janvier 2027 ; si le titulaire ou ses héritiers réclament ensuite l'argent, l'État rembourserait la somme prélevée avec des intérêts.
+concerne: Pas pour vos comptes, livrets et contrats d'assurance-vie actifs. Seulement si de l'argent à votre nom, ou à celui d'un proche décédé, a déjà été transféré à la Caisse des dépôts parce qu'il n'avait pas été réclamé. En cas de réclamation, la somme prélevée serait rendue avec intérêts. Rien n'est applicable tant que le budget n'est pas définitivement voté et publié.
+etape: La première partie du budget est considérée comme adoptée par l'Assemblée nationale en nouvelle lecture, après le rejet des motions de censure le 14 décembre 2026. Les motions de censure déposées contre le 49.3 sur la seconde partie sont examinées le 16 décembre 2026 ; si elles sont rejetées, le projet de loi sera considéré comme adopté en nouvelle lecture. Le Sénat examinera ensuite le texte en nouvelle lecture, puis l'Assemblée statuera en lecture définitive. Le Conseil constitutionnel pourra ensuite être saisi. Le taux peut encore changer.
+source_nom: Assemblée nationale, texte sur lequel le Gouvernement a engagé sa responsabilité, PLF 2027 nouvelle lecture, article 23 (12 décembre 2026)
+source_url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609-n0_rapport-fond.pdf
+verifier: Une recherche gratuite sur Ciclade indique si de l'argent vous attend.
+verifier_url: https://ciclade.caissedesdepots.fr
