@@ -1,0 +1,15 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Retraites 2027 : le gel prévu au-delà de 1 260 € par mois est écarté du budget de la Sécurité sociale
+date: 2026-12-18
+reference: Projet de loi de financement de la sécurité sociale 2027, article 35 du projet initial (supprimé dans le texte de lecture définitive)
+statut: rejete
+cibles: Retraite
+apercu: L'article qui pouvait priver de hausse en 2027 les pensions de base des retraités touchant plus de 1 260 € par mois au total est supprimé. Ce n'est pas encore définitif.
+propose: Le projet initial du gouvernement prévoyait, à l'article 35, de limiter en 2027 la hausse des pensions de base selon le total des pensions perçues, base et complémentaires réunies. Jusqu'à 1 260 € par mois, la hausse restait normale. Juste au-dessus, elle était réduite. Au-delà d'un second seuil, proche du premier, il n'y avait pas de hausse, sauf décret ultérieur. Le Sénat a supprimé cet article le 16 novembre 2026. Il reste supprimé dans le texte sur lequel le gouvernement a engagé sa responsabilité (article 49.3) le 16 décembre 2026, en lecture définitive à l'Assemblée nationale. La règle habituelle s'appliquerait donc à toutes les pensions de base au 1er janvier 2027 : une hausse calculée sur l'inflation. L'annexe du texte retient, comme hypothèse, une revalorisation des pensions de retraite de 1,8 % en moyenne annuelle en 2027.
+concerne: Oui si vous touchez une pension de retraite de base et que le total de vos pensions, base et complémentaires, dépasse 1 260 € par mois : votre pension de base suivrait la hausse habituelle. Jusqu'à 1 260 €, rien ne change : la hausse normale était déjà prévue. Les retraites complémentaires suivent leurs propres règles. Les revenus de vos placements ne sont pas concernés.
+etape: Deux motions de censure sont examinées le 18 décembre 2026 à partir de 16 h : si elles sont rejetées, le texte sera définitivement adopté par le Parlement. Le Conseil constitutionnel pourra ensuite être saisi, avant la publication de la loi. Rien n'est définitif avant cette publication.
+source_nom: Assemblée nationale, texte sur lequel le Gouvernement a engagé sa responsabilité, PLFSS 2027 lecture définitive (16 décembre 2026)
+source_url: https://www.assemblee-nationale.fr/dyn/static/17/pdf/txtsgvt/plfss2027-lecturedef-txtgvt.pdf
+verifier: Le calendrier des motions de censure à l'Assemblée nationale
+verifier_url: https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-deux-motions-de-censure-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-le-projet-de-loi-de-financement-de-la-secu

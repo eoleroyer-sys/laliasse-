@@ -1,0 +1,15 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Retraités : le plafond de 1 000 € pour l'abattement de 10 % est maintenu dans le budget 2027 de l'Assemblée
+date: 2026-12-18
+reference: Projet de loi de finances 2027, article 3 (texte de nouvelle lecture à l'Assemblée nationale)
+statut: adopte
+cibles: Retraite
+apercu: Le plafond de 1 000 € voté par le Sénat est repris dans le texte de l'Assemblée, avec une protection d'un an pour des foyers sans impôt à payer. Ce n'est pas encore définitif.
+propose: Les pensions de retraite bénéficient d'un abattement de 10 % avant le calcul de l'impôt sur le revenu. Il est aujourd'hui plafonné à 4 439 € par foyer. Le budget 2027, considéré comme adopté par l'Assemblée nationale en nouvelle lecture le 16 décembre 2026 (article 49.3), ramène ce plafond à 1 000 € pour les pensions de retraite, comme l'avait voté le Sénat le 24 novembre 2026. Nouveauté par rapport au Sénat : pour l'imposition des revenus de 2026, l'ancien plafond resterait applicable aux foyers qui ont perçu des pensions de retraite en 2025 et dont l'impôt sur les revenus de 2025 était trop faible pour être mis en recouvrement. Le texte prévoit aussi que le gouvernement remette au Parlement, avant le 31 janvier 2027, un rapport sur les moyens de revenir sur cette baisse.
+concerne: Oui si votre foyer déclare plus de 10 000 € de pensions de retraite par an (total du foyer) : au-delà, l'abattement n'augmenterait plus, et l'impôt pourrait augmenter. Non, pour l'imposition des revenus de 2026, si vous avez perçu des pensions de retraite en 2025 et n'avez pas eu d'impôt à payer sur vos revenus de 2025 parce qu'il était nul ou inférieur au seuil de mise en recouvrement. Cette mesure ne modifie pas l'imposition des intérêts, dividendes et plus-values de vos placements. Rien n'est applicable tant que le budget n'est pas définitivement voté et publié.
+etape: Le gouvernement a engagé sa responsabilité (article 49.3) le 16 décembre 2026 sur le budget en lecture définitive. Deux motions de censure sont examinées le 18 décembre 2026 à partir de 16 h : si elles sont rejetées, le budget sera définitivement adopté par le Parlement. Le Conseil constitutionnel pourra ensuite être saisi, avant la publication de la loi.
+source_nom: Assemblée nationale, texte sur lequel le Gouvernement a engagé sa responsabilité, PLF 2027 nouvelle lecture, article 3 (12 décembre 2026)
+source_url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609-n0_rapport-fond.pdf
+verifier: Le calendrier des motions de censure à l'Assemblée nationale
+verifier_url: https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-le-projet-de-loi-de-finances-pour-2027-en-lecture-definitive
