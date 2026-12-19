@@ -1,0 +1,15 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Dons d'argent en 2027 : exonération à 70 000 € et taux de 6 % définitivement votés
+date: 2026-12-19
+reference: Projet de loi de finances 2027, article 9 du texte définitif (article 4 du projet initial)
+statut: adopte
+cibles: Transmission
+apercu: Le Parlement a définitivement adopté le budget 2027. Les limites d'âge de 50 et 80 ans présentes dans la version du Sénat n'y figurent plus. La loi n'est pas encore publiée.
+propose: Le budget 2027 est considéré comme définitivement adopté depuis le 18 décembre 2026, après le rejet des deux motions de censure déposées contre ce texte à l'Assemblée nationale. Pour les dons de sommes d'argent en pleine propriété faits du 1er janvier au 31 décembre 2027, il prévoit deux mesures. L'exonération des dons familiaux d'argent passe de 31 865 € à 70 000 € par donateur et par bénéficiaire, quel que soit l'âge du donateur, dans la limite de 300 000 € par bénéficiaire. Aujourd'hui, le plafond de 31 865 € vaut pour quinze ans entre un même donateur et un même bénéficiaire ; l'article 9 ne précise pas comment sont pris en compte les dons déjà exonérés au cours des quinze dernières années. Par ailleurs, ces dons sont soumis à un taux unique de 6 %, dans la limite de 150 000 € par donateur et par bénéficiaire, et de 300 000 € par bénéficiaire. Le taux est de 5 % si le bénéficiaire verse au moins 1,1 % des sommes reçues à certains organismes d'intérêt général. Le Sénat avait voté des montants plus bas (exonération de 50 000 €, taux de 6 % jusqu'à 100 000 € par donateur et par bénéficiaire et 200 000 € par bénéficiaire). Dans sa version, le taux de 6 % était réservé aux bénéficiaires de moins de 50 ans, et les deux mesures aux donateurs de moins de 80 ans. Ces limites d'âge ne figurent plus dans le texte définitif.
+concerne: Oui si vous envisagez de donner de l'argent en 2027 à un enfant, petit-enfant ou arrière-petit-enfant majeur ou émancipé (à défaut de descendants, à un neveu ou une nièce, ou par représentation à un petit-neveu ou une petite-nièce), ou si vous pouvez en recevoir. Non pour les dons faits en 2026, pour les bénéficiaires mineurs non émancipés, ni pour les dons de biens autres que des sommes d'argent (immobilier, titres).
+etape: Le Conseil constitutionnel doit encore se prononcer s'il est saisi ; le Premier ministre a annoncé une saisine sur une autre mesure du budget. La loi doit ensuite être promulguée et publiée au Journal officiel, en principe avant la fin de l'année. Rien n'est applicable avant cette publication.
+source_nom: Assemblée nationale, texte sur lequel le Gouvernement a engagé sa responsabilité, PLF 2027 lecture définitive, article 9
+source_url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b3663-n0_rapport-fond
+verifier: Le résultat du vote du 18 décembre 2026 à l'Assemblée nationale
+verifier_url: https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-le-projet-de-loi-de-finances-pour-2027-en-lecture-definitive

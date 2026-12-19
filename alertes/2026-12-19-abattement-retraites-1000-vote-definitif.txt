@@ -1,0 +1,15 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Retraités : l'abattement de 10 % plafonné à 1 000 € est définitivement voté
+date: 2026-12-19
+reference: Projet de loi de finances 2027, article 7 du texte définitif (article 3 du projet initial)
+statut: adopte
+cibles: Retraite
+apercu: Le Parlement a définitivement adopté le budget 2027, qui ramène le plafond de l'abattement de 10 % de 4 439 € à 1 000 € par foyer. La loi n'est pas encore publiée.
+propose: Les pensions de retraite bénéficient d'un abattement de 10 % avant le calcul de l'impôt sur le revenu. Il est aujourd'hui plafonné à 4 439 € par foyer. Le budget 2027, considéré comme définitivement adopté depuis le 18 décembre 2026 après le rejet des deux motions de censure déposées contre ce texte à l'Assemblée nationale, ramène ce plafond à 1 000 € pour les pensions de retraite, dès l'imposition des revenus de 2026. Pour les revenus de 2026 seulement, l'ancien plafond reste applicable aux foyers qui ont perçu des pensions de retraite en 2025 et dont l'impôt sur les revenus de 2025 était trop faible pour être mis en recouvrement. Le texte prévoit aussi que le gouvernement remette au Parlement, avant le 31 janvier 2027, un rapport sur les moyens de revenir sur cette baisse.
+concerne: Oui si votre foyer déclare plus de 10 000 € de pensions de retraite par an (total du foyer) : au-delà, l'abattement n'augmente plus, et l'impôt peut augmenter. Non, pour l'imposition des revenus de 2026, si vous avez perçu des pensions de retraite en 2025 et n'avez pas eu d'impôt à payer sur vos revenus de 2025 parce qu'il était nul ou inférieur au seuil de mise en recouvrement. Cette protection ne couvre pas les foyers qui n'ont perçu aucune pension de retraite en 2025. Cette mesure ne modifie pas l'imposition des intérêts, dividendes et plus-values de vos placements.
+etape: Le Conseil constitutionnel doit encore se prononcer s'il est saisi ; le Premier ministre a annoncé une saisine sur une autre mesure du budget. La loi doit ensuite être promulguée et publiée au Journal officiel, en principe avant la fin de l'année. Rien n'est applicable avant cette publication.
+source_nom: Assemblée nationale, texte sur lequel le Gouvernement a engagé sa responsabilité, PLF 2027 lecture définitive, article 7
+source_url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b3663-n0_rapport-fond
+verifier: Le résultat du vote du 18 décembre 2026 à l'Assemblée nationale
+verifier_url: https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-le-projet-de-loi-de-finances-pour-2027-en-lecture-definitive
