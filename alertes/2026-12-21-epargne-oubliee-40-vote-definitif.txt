@@ -1,0 +1,15 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Épargne oubliée : le prélèvement de 40 % sur l'argent non réclamé est définitivement voté
+date: 2026-12-21
+reference: Projet de loi de finances 2027, article 79 du texte définitif (article 23 du projet initial)
+statut: adopte
+cibles: Assurance-vie, Livrets
+apercu: Le budget 2027, définitivement adopté, prévoit un prélèvement de 40 % sur l'argent oublié transféré à la Caisse des dépôts. Vos comptes actifs ne sont pas concernés. La loi n'est pas encore publiée.
+propose: Le budget 2027 est considéré comme définitivement adopté depuis le 18 décembre 2026, après le rejet des deux motions de censure déposées contre ce texte à l'Assemblée nationale. Son article 79 crée, pour 2027 seulement, un prélèvement exceptionnel de 40 % sur l'argent oublié détenu par la Caisse des dépôts, notamment l'argent des comptes bancaires inactifs et des contrats d'assurance-vie et de capitalisation non réclamés. Le Gouvernement proposait 17 % au départ. Le prélèvement porte sur les sommes détenues au 31 décembre 2026 et est dû au 1er janvier 2027. La Caisse des dépôts le prélève directement sur ces sommes et le reverse à l'État. Si le titulaire ou ses héritiers réclament ensuite leur argent, l'État rembourse la somme prélevée, avec des intérêts, par l'intermédiaire de la Caisse des dépôts.
+concerne: Cela ne concerne pas vos comptes, livrets et contrats d'assurance-vie actifs. Cela vous concerne seulement si de l'argent à votre nom, ou à celui d'un proche décédé, a été transféré à la Caisse des dépôts, au plus tard le 31 décembre 2026, parce qu'il n'avait pas été réclamé. En cas de réclamation, même après le prélèvement, la somme prélevée est rendue avec intérêts, tant que l'argent n'est pas définitivement revenu à l'État.
+etape: Le Conseil constitutionnel doit encore se prononcer s'il est saisi ; à ce stade, aucune saisine annoncée publiquement ne vise cette mesure. La loi doit ensuite être promulguée et publiée au Journal officiel, en principe avant la fin de l'année. Rien n'est applicable avant cette publication.
+source_nom: Assemblée nationale, texte sur lequel le Gouvernement a engagé sa responsabilité, PLF 2027 lecture définitive, article 79
+source_url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b3663-n0_rapport-fond
+verifier: Une recherche gratuite sur Ciclade indique si de l'argent vous attend.
+verifier_url: https://ciclade.caissedesdepots.fr
