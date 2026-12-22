@@ -1,0 +1,15 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Épargne salariale : le déblocage exceptionnel jusqu'à 7 500 € est définitivement voté
+date: 2026-12-22
+reference: Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle, articles 1er et 2 bis
+statut: adopte
+cibles: Epargne salariale
+apercu: Le Parlement a définitivement adopté, le 17 décembre 2026, un déblocage exceptionnel de la participation et de l'intéressement, jusqu'à 7 500 €. La loi n'est pas encore publiée.
+propose: Le Sénat a adopté le 17 décembre 2026 le texte de la commission mixte paritaire, déjà adopté par l'Assemblée nationale le 15 décembre : le texte est donc définitivement voté par le Parlement. Son article 1er permet aux salariés de demander, en une seule fois, le déblocage de leur participation et de leur intéressement affectés avant le 1er janvier 2027, dans la limite globale de 7 500 € nets de prélèvements sociaux. L'argent doit servir à acheter un ou plusieurs biens ou à payer une ou plusieurs prestations de services. La demande est possible pendant un an à partir de la promulgation de la loi. L'employeur doit informer les salariés dans les deux mois suivant la promulgation. Le texte inscrit aussi dans la loi des cas de déblocage anticipé, dont la naissance ou l'adoption d'un enfant ; ce cas ne vaut que pour les naissances et adoptions survenues après la promulgation.
+concerne: Oui si vous avez de la participation ou de l'intéressement bloqués (sur un PEE, par exemple), affectés avant le 1er janvier 2027. Non pour les sommes placées sur un plan d'épargne retraite (PER d'entreprise, ancien Perco) ni pour celles investies dans des fonds solidaires. Pour les sommes placées en titres de votre entreprise, en parts sociales ou dans des fonds d'actionnariat salarié, le déblocage suppose un accord collectif ou une décision de l'employeur. Le déblocage reste un choix : rien ne change si vous ne demandez rien.
+etape: La loi doit encore être promulguée et publiée au Journal officiel ; le Conseil constitutionnel peut encore être saisi avant. Aucune demande ne peut être faite avant la publication de la loi. Le délai d'un an court à partir de la promulgation.
+source_nom: Sénat, texte de la commission mixte paritaire n° 250 (2026-2027), adopté par l'Assemblée nationale le 15 et par le Sénat le 17 décembre 2026
+source_url: https://www.senat.fr/leg/ppl26-250.html
+verifier: Le dossier législatif à l'Assemblée nationale (étapes et dates des votes)
+verifier_url: https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53699
