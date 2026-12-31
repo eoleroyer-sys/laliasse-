@@ -1,0 +1,13 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Retraités : le Conseil constitutionnel valide le plafond de 1 000 € pour l'abattement de 10 %
+date: 2026-12-31
+reference: Loi de finances pour 2027, article 7 ; décision du Conseil constitutionnel n° 2026-919 DC du 30 décembre 2026
+statut: adopte
+cibles: Retraite
+apercu: Saisi par des députés, le Conseil constitutionnel a jugé conforme, le 30 décembre 2026, la baisse de 4 439 € à 1 000 € du plafond de l'abattement de 10 % sur les pensions de retraite.
+propose: Les pensions de retraite bénéficient d'un abattement de 10 % avant le calcul de l'impôt sur le revenu, plafonné aujourd'hui à 4 439 € par foyer. Le budget 2027 ramène ce plafond à 1 000 € pour les pensions de retraite. Les autres pensions restent soumises au plafond général. Des députés soutenaient que cette mesure ne reposait pas sur des critères objectifs et rationnels et méconnaissait l'égalité. Le Conseil constitutionnel a écarté ces critiques et déclaré conformes à la Constitution les mots « dont 1 000 € au maximum au titre des pensions de retraite ».
+concerne: Oui si votre foyer déclare plus de 10 000 € de pensions de retraite par an : au-delà, l'abattement n'augmente plus et l'impôt peut augmenter. Non si les pensions de retraite de votre foyer ne dépassent pas 10 000 € par an. Cette mesure ne modifie pas l'imposition des intérêts, dividendes et plus-values de vos placements. Le texte voté prévoit des règles particulières pour l'imposition des revenus de 2026, détaillées dans notre alerte du 19 décembre 2026.
+etape: Le Conseil constitutionnel a statué : cette mesure ne peut plus être censurée. La loi doit encore être promulguée et publiée au Journal officiel ; elle ne s'applique qu'à partir de cette publication.
+source_nom: Conseil constitutionnel, décision n° 2026-919 DC du 30 décembre 2026, paragraphes 75 à 84
+source_url: https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm

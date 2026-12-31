@@ -1,0 +1,13 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Location meublée : le Conseil constitutionnel valide le plafond d'amortissement de 10 000 € par an
+date: 2026-12-31
+reference: Loi de finances pour 2027, article 17 ; décision du Conseil constitutionnel n° 2026-919 DC du 30 décembre 2026
+statut: adopte
+cibles: Location meublee
+apercu: Saisi par des parlementaires, le Conseil constitutionnel a jugé conforme, le 30 décembre 2026, la limite d'amortissement en location meublée non professionnelle votée dans le budget 2027.
+propose: Le budget 2027 limite l'amortissement déductible d'un logement loué en meublé non professionnel à 2,5 % par an, dans la limite de 10 000 € par an et par foyer fiscal (1,5 % et 5 000 € pour un meublé de tourisme). L'amortissement non déduit des exercices clos à partir du 1er janvier 2027 ne peut plus être reporté. Celui des exercices clos avant cette date reste déductible jusqu'aux exercices clos le 31 décembre 2036 ; pour un meublé de tourisme, cette déduction est limitée à la moitié du résultat. Les requérants contestaient notamment l'imprécision des plafonds et l'atteinte aux situations acquises. Le Conseil constitutionnel a écarté ces critiques et déclaré ces règles conformes à la Constitution. Il relève que ces règles entrent en vigueur au 31 décembre 2026, selon la règle générale du texte (article 105, 2°).
+concerne: Oui si vous louez un logement en location meublée non professionnelle (LMNP) au régime réel et que vous déduisez un amortissement, y compris pour une location déjà en cours. Non si vous êtes au régime micro-BIC, qui ne permet pas de déduire d'amortissement.
+etape: Le Conseil constitutionnel a statué : cette mesure ne peut plus être censurée. La loi doit encore être promulguée et publiée au Journal officiel. Une fois publiée, le plafond pourrait s'appliquer dès l'exercice clos le 31 décembre 2026 ; ce point reste à confirmer par l'administration fiscale.
+source_nom: Conseil constitutionnel, décision n° 2026-919 DC du 30 décembre 2026, paragraphes 85 à 114
+source_url: https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm
