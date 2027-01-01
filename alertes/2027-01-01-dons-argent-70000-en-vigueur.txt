@@ -1,0 +1,15 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Dons d'argent : l'exonération de 70 000 € et le taux de 6 % s'appliquent depuis le 1er janvier 2027
+date: 2027-01-01
+reference: Loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027, article 9
+statut: en_vigueur
+cibles: Transmission
+apercu: Le budget 2027 est publié au Journal officiel du 31 décembre 2026. Les nouvelles règles valent pour les dons d'argent faits du 1er janvier au 31 décembre 2027.
+propose: Pour les dons de sommes d'argent en pleine propriété faits du 1er janvier au 31 décembre 2027, l'article 9 prévoit deux mesures. L'exonération des dons familiaux d'argent (article 790 G du code général des impôts) passe de 31 865 € à 70 000 € par donateur et par bénéficiaire, quel que soit l'âge du donateur, dans la limite de 300 000 € par bénéficiaire. Ces dons sont aussi soumis à un taux unique de 6 %, dans la limite de 150 000 € par donateur et par bénéficiaire, et de 300 000 € par bénéficiaire. Le taux est de 5 % si le bénéficiaire verse, avant la déclaration ou l'enregistrement du don, au moins 1,1 % des sommes reçues à certains organismes d'intérêt général ; ce versement n'ouvre pas droit à réduction d'impôt. Le bénéficiaire doit déclarer ou faire enregistrer le don dans un délai d'un mois à compter de la date du don. Ces dons ne sont pas pris en compte pour l'application de l'article 784 du code général des impôts, qui organise le rappel des donations antérieures. L'article 9 ne précise pas comment sont traités les dons déjà exonérés au cours des quinze dernières années.
+concerne: Oui si vous donnez de l'argent en 2027 à un enfant, petit-enfant ou arrière-petit-enfant âgé d'au moins 18 ans ou émancipé (à défaut de descendants, à un neveu ou une nièce, ou par représentation à un petit-neveu ou une petite-nièce), ou si vous recevez un tel don. Non pour les dons faits en 2026 ou après le 31 décembre 2027, pour les bénéficiaires mineurs non émancipés, ni pour les dons de biens autres que des sommes d'argent (immobilier, titres).
+etape: La loi est publiée au Journal officiel du 31 décembre 2026 : ces règles s'appliquent aux dons faits depuis le 1er janvier 2027, jusqu'au 31 décembre 2027. Le Conseil constitutionnel n'a pas censuré cet article (décision n° 2026-919 DC du 30 décembre 2026). L'administration fiscale doit encore publier ses commentaires (BOFiP).
+source_nom: Journal officiel du 31 décembre 2026, loi n° 2026-1330 de finances pour 2027, article 9
+source_url: https://www.budget.gouv.fr/documentation/file-download/34655
+verifier: Ministère de l'Économie, « Particuliers : ce qui change au 1er janvier 2027 »
+verifier_url: https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027
