@@ -1,0 +1,15 @@
+# Une alerte = un fichier comme celui-ci. Une ligne par champ : "nom: valeur".
+# Les lignes qui commencent par # sont ignorées.
+titre: Épargne salariale : le déblocage exceptionnel jusqu'à 7 500 € est ouvert, la loi est publiée
+date: 2027-01-02
+reference: Loi n° 2026-1299 du 29 décembre 2026 visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle, articles 1er et 2 bis
+statut: en_vigueur
+cibles: Epargne salariale
+apercu: La loi est publiée au Journal officiel du 30 décembre 2026. Les salariés peuvent demander, pendant un an à compter du 29 décembre 2026, le déblocage de leur participation et de leur intéressement, dans la limite de 7 500 €.
+propose: La loi n° 2026-1299 du 29 décembre 2026 permet aux salariés de demander le déblocage de leurs droits de participation et de leurs sommes d'intéressement affectés avant le 1er janvier 2027, avant la fin de la période de blocage. Le déblocage se fait en une seule fois, dans la limite globale de 7 500 € nets de prélèvements sociaux. L'argent doit servir à financer l'achat d'un ou plusieurs biens ou d'une ou plusieurs prestations de services. Les sommes débloquées gardent les exonérations prévues par le code du travail. L'employeur doit informer les salariés de cette possibilité dans les deux mois suivant la promulgation. La loi ajoute aussi des cas de déblocage anticipé : la naissance ou l'adoption d'un enfant, et la maladie, le handicap ou l'accident d'une particulière gravité d'un enfant à charge nécessitant une présence soutenue et des soins contraignants. Le cas de la naissance ou de l'adoption ne vaut que pour les naissances et adoptions survenues après la promulgation.
+concerne: Oui si vous avez de la participation ou de l'intéressement bloqués (sur un PEE, par exemple), affectés avant le 1er janvier 2027. Non pour les sommes placées sur un plan d'épargne retraite (PER d'entreprise, ancien Perco), ni pour celles investies dans des fonds solidaires. Non plus pour vos versements volontaires ni pour l'abondement de l'employeur : la loi ne vise que la participation et l'intéressement. Pour les sommes placées en titres de votre entreprise, en parts sociales ou dans certains fonds d'actionnariat salarié, le déblocage suppose un accord collectif ou une décision de l'employeur. Le déblocage reste un choix : rien ne change si vous ne demandez rien.
+etape: La loi est promulguée le 29 décembre 2026 et publiée au Journal officiel n° 304 du 30 décembre 2026. La demande de déblocage est possible pendant un an à compter de la promulgation, en une seule fois. L'employeur a deux mois à compter de la promulgation pour informer les salariés. Un rapport d'évaluation du Gouvernement est prévu au plus tard six mois après la fin de ce délai d'un an.
+source_nom: Sénat, dossier législatif de la loi n° 2026-1299 du 29 décembre 2026 (JO n° 304 du 30 décembre 2026)
+source_url: https://www.senat.fr/dossier-legislatif/ppl25-325.html
+verifier: Le texte définitif adopté par le Parlement (texte de la commission mixte paritaire)
+verifier_url: https://www.senat.fr/leg/ppl26-250.html
